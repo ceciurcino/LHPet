@@ -32,7 +32,7 @@
 ### Pré-requisitos
 Antes de começar, você precisará ter instalado em sua máquina:
 - [Git](https://git-scm.com)
-- [.NET SDK](https://dotnet.microsoft.com/download) *(ou o navegador, caso seja apenas front-end)*
+- [.NET SDK](https://dotnet.microsoft.com/download) 
 
 ### Passo a passo
 
